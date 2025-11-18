@@ -1,0 +1,21 @@
+#flexb {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+#a {
+    background-color: greenyellow;
+    width: 200px;
+    height: 200px;
+    font-size: 30px;
+}
+.box {
+    min-height: 800px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 20px;
+    border: 8px solid red;
+    flex-wrap:wrap;
+}
